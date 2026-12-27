@@ -45,5 +45,11 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Adli goruntu analizi icin fotograf cekmek uzere kamera erisimi gerekir.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Analiz edilecek gorselleri secmek icin fotograf arsivine erisim gerekir.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Islenen gorselleri veya raporlari arsivinize kaydetmek icin izin gerekir.</string>
 </dict>
 </plist>
